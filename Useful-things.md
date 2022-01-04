@@ -1,0 +1,24 @@
+# Go
+
+__Create a run.bat for faster compiling and executing__, only for Windows
+>     go build -o name-of-app.exe ./directory/of/main/. || exit b
+>     name-of-app.exe
+
+__Go test, coverage and analysis__
+>     go test -coverprofile=coverage.out && go tool cover -html=coverage.out
+
+# Soda
+
+With pop package. Come with Buffalo, but can use it outside of Buffalo. [More info](https://gobuffalo.io/en/docs/db/getting-started).
+
+__Droppping database__
+>     soda drop -a
+
+__Generate a new empty migration__
+>     soda generate sql name_of_migration
+
+__Apply migration__
+>     soda migrate` | `soda mirgate up
+
+__Rollback migration__
+>     soda migrate down
