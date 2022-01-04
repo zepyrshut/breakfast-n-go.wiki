@@ -22,3 +22,9 @@ __Apply migration__
 
 __Rollback migration__
 >     soda migrate down
+
+# Git
+
+__Remove committed files from repository__
+>     First add folder/file to .gitignore, then
+>     git rm --cached path/to/file
