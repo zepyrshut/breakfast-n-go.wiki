@@ -1,8 +1,12 @@
 # Go
 
-__Create a run.bat for faster compiling and executing__, only for Windows
+__For faster compiling and executing, you can create a run.bat__, only for Windows
 >     go build -o name-of-app.exe ./directory/of/main/. || exit b
 >     name-of-app.exe
+
+__Same as above for Mac and Linux, create a run.sh__
+>     #!/bin/bash
+>     go build -o name-of-app directory/of/main/*.go && ./name-of-app
 
 __Go test, coverage and analysis__
 >     go test -coverprofile=coverage.out && go tool cover -html=coverage.out
